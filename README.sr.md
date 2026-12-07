@@ -66,7 +66,7 @@ Komande pokrenite iz korena Magento projekta. Izaberite jedan način instalacije
 
 ```bash
 composer config repositories.mb-admin-category-style vcs https://github.com/marvikonvic/MB_AdminCategoryStyle.git
-composer require mb/module-admin-category-style:dev-main
+composer require marvikonvic/module-admin-category-style:dev-main
 ```
 
 ### Ručna instalacija
@@ -89,7 +89,7 @@ U produkcionom režimu ponovo izgradite Admin statičke resurse kroz redovan pro
 
 ## 5. Ažuriranje
 
-Za Composer instalaciju pokrenite `composer update mb/module-admin-category-style`. Za ručnu instalaciju ažurirajte klon komandom `git -C app/code/MB/AdminCategoryStyle pull --ff-only` ili zamenite fajlove modula kopijom iz novije arhive.
+Za Composer instalaciju pokrenite `composer update marvikonvic/module-admin-category-style`. Za ručnu instalaciju ažurirajte klon komandom `git -C app/code/MB/AdminCategoryStyle pull --ff-only` ili zamenite fajlove modula kopijom iz novije arhive.
 
 Zatim pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean layout block_html`.
 
@@ -97,7 +97,7 @@ U produkcionom režimu ponovo izgradite Admin statičke resurse kroz redovan pro
 
 ## 6. Uklanjanje
 
-Najpre pokrenite `bin/magento module:disable MB_AdminCategoryStyle`, pa uklonite Composer paket komandom `composer remove mb/module-admin-category-style` ili premestite direktorijum ručno instaliranog modula van projekta.
+Najpre pokrenite `bin/magento module:disable MB_AdminCategoryStyle`, pa uklonite Composer paket komandom `composer remove marvikonvic/module-admin-category-style` ili premestite direktorijum ručno instaliranog modula van projekta.
 
 Posle uklanjanja modula pokrenite `bin/magento setup:upgrade` i `bin/magento cache:clean layout block_html`.
 
