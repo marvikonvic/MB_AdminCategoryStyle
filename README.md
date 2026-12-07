@@ -64,6 +64,14 @@ Run the commands from the Magento project root. Choose one installation method.
 
 ### Composer installation
 
+Install the development version from [Packagist](https://packagist.org/packages/marvikonvic/module-admin-category-style). The package currently has no stable release, so specify `dev-main`.
+
+```bash
+composer require marvikonvic/module-admin-category-style:dev-main
+```
+
+To install directly from GitHub instead, add the VCS repository before running the same command.
+
 ```bash
 composer config repositories.mb-admin-category-style vcs https://github.com/marvikonvic/MB_AdminCategoryStyle.git
 composer require marvikonvic/module-admin-category-style:dev-main

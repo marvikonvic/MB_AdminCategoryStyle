@@ -64,6 +64,14 @@ Komande pokrenite iz korena Magento projekta. Izaberite jedan način instalacije
 
 ### Instalacija putem Composera
 
+Instalirajte razvojnu verziju sa [Packagista](https://packagist.org/packages/marvikonvic/module-admin-category-style). Paket trenutno nema stabilno izdanje, pa navedite `dev-main`.
+
+```bash
+composer require marvikonvic/module-admin-category-style:dev-main
+```
+
+Za instalaciju direktno sa GitHub-a, dodajte VCS repozitorijum pre pokretanja iste komande.
+
 ```bash
 composer config repositories.mb-admin-category-style vcs https://github.com/marvikonvic/MB_AdminCategoryStyle.git
 composer require marvikonvic/module-admin-category-style:dev-main
