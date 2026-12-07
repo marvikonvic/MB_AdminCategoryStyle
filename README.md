@@ -66,7 +66,7 @@ Run the commands from the Magento project root. Choose one installation method.
 
 ```bash
 composer config repositories.mb-admin-category-style vcs https://github.com/marvikonvic/MB_AdminCategoryStyle.git
-composer require mb/module-admin-category-style:dev-main
+composer require marvikonvic/module-admin-category-style:dev-main
 ```
 
 ### Manual installation
@@ -89,7 +89,7 @@ In production mode, rebuild Admin static assets through your deployment process.
 
 ## 5. Updating
 
-Run `composer update mb/module-admin-category-style` for a Composer installation. For a manual installation, update the clone with `git -C app/code/MB/AdminCategoryStyle pull --ff-only` or replace the module files with a copy from the newer archive.
+Run `composer update marvikonvic/module-admin-category-style` for a Composer installation. For a manual installation, update the clone with `git -C app/code/MB/AdminCategoryStyle pull --ff-only` or replace the module files with a copy from the newer archive.
 
 Then run `bin/magento setup:upgrade` and `bin/magento cache:clean layout block_html`.
 
@@ -97,7 +97,7 @@ In production mode, rebuild Admin static assets through your deployment process.
 
 ## 6. Removing
 
-Run `bin/magento module:disable MB_AdminCategoryStyle` first, then remove the Composer package with `composer remove mb/module-admin-category-style` or move the manual module directory out of the project.
+Run `bin/magento module:disable MB_AdminCategoryStyle` first, then remove the Composer package with `composer remove marvikonvic/module-admin-category-style` or move the manual module directory out of the project.
 
 Run `bin/magento setup:upgrade` and `bin/magento cache:clean layout block_html` after removing the module.
 
