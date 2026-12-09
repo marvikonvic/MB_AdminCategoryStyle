@@ -26,6 +26,7 @@ Magento 2 Admin modul koji olakšava razlikovanje neaktivnih kategorija u stablu
 - [6. Uklanjanje](#6-uklanjanje)
 - [7. Upotreba](#7-upotreba)
 - [8. Konfiguracija](#8-konfiguracija)
+- [Demo](#demo)
 - [9. Snimci ekrana](#9-snimci-ekrana)
 - [10. Preuzimanje arhive](#10-preuzimanje-arhive)
 - [12. Licenca](#12-licenca)
@@ -122,6 +123,10 @@ Boja se nalazi u fajlu:
 [`view/adminhtml/web/css/category-tree.css`](view/adminhtml/web/css/category-tree.css).
 
 Podrazumevana vrednost je `#777`. Aktivne kategorije nemaju dodatno CSS pravilo i zato ostaju nepromenjene.
+
+## Demo
+
+[Otvorite Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
 
 ## 9. Snimci ekrana
 
