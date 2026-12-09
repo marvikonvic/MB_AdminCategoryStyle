@@ -26,6 +26,7 @@ A Magento 2 Admin module that makes inactive categories easier to distinguish in
 - [6. Removing](#6-removing)
 - [7. Usage](#7-usage)
 - [8. Configuration](#8-configuration)
+- [Demo](#demo)
 - [9. Screenshots](#9-screenshots)
 - [10. Download](#10-download)
 - [12. License](#12-license)
@@ -122,6 +123,10 @@ The color is defined in:
 [`view/adminhtml/web/css/category-tree.css`](view/adminhtml/web/css/category-tree.css).
 
 The default value is `#777`. No additional CSS rule is applied to active categories, so their original appearance is preserved.
+
+## Demo
+
+[Open the Stagento demo Admin](https://demo.stagento.com/admin_hooi9oz/)
 
 ## 9. Screenshots
 
