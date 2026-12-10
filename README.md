@@ -1,5 +1,7 @@
 # MB_AdminCategoryStyle
 
+![MB_AdminCategoryStyle - Spot inactive categories in Magento 2 Admin](docs/images/admin-category-style-banner-en.png)
+
 [![Version](https://img.shields.io/badge/version-1.0.0-0A66C2.svg)](https://github.com/marvikonvic/MB_AdminCategoryStyle)
 [![Magento](https://img.shields.io/badge/Magento-2.4.9%20tested-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/MB_AdminCategoryStyle)
 [![PHP](https://img.shields.io/badge/PHP-8.5.4%20tested-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
